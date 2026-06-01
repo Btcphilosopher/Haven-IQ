@@ -1,0 +1,6 @@
+{
+  "name": "Haven IQ",
+  "description": "Premium PropTech platform combining property discovery, valuation intelligence, agent scheduling, and neighbourhood analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
